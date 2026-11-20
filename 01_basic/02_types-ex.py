@@ -19,7 +19,7 @@ print(type("hola mon"))
 # Exercici 3
 # Imprimeix el tipus del resultat de la comparació 10 > 5
 
-=======
+
 ###
 # Exercicis - types()
 # Completa els exercicis següents utilitzant la funció type()
@@ -40,5 +40,4 @@ print(type("hola mon"))
 # Exercici 3
 # Imprimeix el tipus del resultat de la comparació 10 > 5
 
->>>>>>> Stashed changes
 print(type(10>5))
