@@ -177,8 +177,8 @@ else:
 # d'usuaris. Assigna prioritat crítica si afecta un servei crític i no hi ha
 # alternativa, o si afecta almenys 50 usuaris i no hi ha alternativa; alta si
 # afecta almenys 10 usuaris o un servei crític; en qualsevol altre cas, baixa.
-
-servei=(input("intro xifra (s/n): "))
+"""
+servei=(input("intro xifra (s/n): "))# .lower() i .strip()!!!
 usuaris_afectats=int(input("intro xifra: "))
 alternativa=(input("intro xifra (s/n): "))
 
@@ -190,3 +190,4 @@ elif usuaris_afectats>=10 or servei=="s":
     print("alta")
 else:
     print("baixa")
+"""
