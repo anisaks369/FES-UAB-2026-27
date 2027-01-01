@@ -1,3 +1,8 @@
+'''
+EN GENERAL TOT BE, REPAS RAPID
+'''
+
+
 ###
 # EXERCICIS (range)
 ###
@@ -46,6 +51,6 @@ print (comtador)
 # Demana a l'usuari que introdueixi un número.
 # Imprimeix la taula de multiplicar d'aquest número (de l'1 al 10) fent servir un bucle for i range().
 
-num= int(input("introdueix un numero"))
+num= int(input("introdueix un numero:"))
 for xifra in range(1,11):
     print(num*xifra)
